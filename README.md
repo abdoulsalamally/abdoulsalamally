@@ -52,7 +52,10 @@
 ### 🔥 GitHub Streak
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </div>
 
 <br>
