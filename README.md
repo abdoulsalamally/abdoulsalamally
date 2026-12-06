@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=35&center=true&vCenter=true&width=550&height=70&duration=4000&color=58A6FF&lines=Hi+There!+👋;I'm+Abdoul+Salam+Ally;Software+Engineer+from+Dubai" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Righteous&size=32&center=true&vCenter=true&width=600&height=70&duration=4000&color=58A6FF&lines=Hi+There!+👋;I'm+Abdoul+Salam+Ally;Full-Stack+Software+Engineer+%26+AI+Developer" alt="Typing SVG" />
 </div>
 
 <br>
 
 <div align="center">
-  <h3>🚀 Software Engineer | Full-Stack Developer | Building cool things with code</h3>
-  <p>Based in Dubai, UAE • Passionate about React, Node.js, TypeScript & AI</p>
+  <h3>🚀 Highly Skilled Full-Stack Software Engineer & AI Application Developer</h3>
+  <p>Based in Dubai, UAE • Building modern web applications and intelligent systems</p>
 </div>
 
 <br>
@@ -39,23 +39,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdoulsalamally&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdoulsalamally&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<br>
-
----
-
 ### 🛠️ Technologies & Tools
 
 <div align="center">
@@ -66,17 +49,28 @@
 
 ---
 
+### 🔥 GitHub Streak
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br>
+
+---
+
 ### 💼 About Me
 
-- 🔭 Currently working on full-stack applications and AI-powered projects
-- 🌱 Always learning and exploring new technologies
-- 💬 Feel free to reach out if you want to collaborate or just chat about tech
-- ⚡ Fun fact: I love building things that solve real problems
+- 🔭 Full-Stack Software Engineer & AI Application Developer
+- 🧠 Passionate about building scalable web applications and intelligent systems
+- 🌱 Continuously learning and exploring new technologies in AI and software engineering
+- 💬 Open to collaboration, freelance projects, and interesting opportunities
+- ⚡ Based in Dubai, UAE
 
 <br>
 
 ---
 
 <div align="center">
-  <p>Thanks for visiting! Let's connect ✨</p>
+  <p>Thanks for visiting! Let's connect and build something great ✨</p>
 </div>
