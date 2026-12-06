@@ -1,28 +1,39 @@
-&#x20;\<!-- ===================================================== -->
+<!-- ================================================= -->
+<!-- ABDOUL SALAM ALLY | GITHUB PROFILE -->
+<!-- ================================================= -->
 
-\<!-- ABDOUL SALAM ALLY | GITHUB PROFILE -->
+<div align="center">
 
-\<!-- ===================================================== -->
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=27&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=65&lines=Abdoul+Salam+Ally;SOFTWARE+ENGINEER;AI+%26+INTELLIGENT+SYSTEMS+ENGINEER;FULL-STACK+%7C+AI+%7C+SYSTEM+ARCHITECTURE" alt="Typing SVG" />
 
-\<div align="center">
+<br/>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=27&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=65&lines=ABDoul+SALAM+ALLY;SOFTWARE+ENGINEER;AI+%26+INTELLIGENT+SYSTEMS+ENGINEER;FULL-STACK+%7C+AI+%7C+SYSTEM+ARCHITECTURE](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=27\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=800\&height=65\&lines=ABDoul+SALAM+ALLY;SOFTWARE+ENGINEER;AI+%26+INTELLIGENT+SYSTEMS+ENGINEER;FULL-STACK+%7C+AI+%7C+SYSTEM+ARCHITECTURE)" alt="Typing SVG" />
+<img src="https://img.shields.io/badge/FULL--STACK-ENGINEERING-0EA5E9?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/ARTIFICIAL-INTELLIGENCE-8B5CF6?style=flat-square&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/INTELLIGENT-SYSTEMS-06B6D4?style=flat-square&labelColor=0D1117" />
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/FULL--STACK-ENGINEERING-0EA5E9?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/FULL--STACK-ENGINEERING-0EA5E9?style=flat-square\&labelColor=0D1117)" />
-&#x20; \<img src="[https://img.shields.io/badge/ARTIFICIAL-INTELLIGENCE-8B5CF6?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/ARTIFICIAL-INTELLIGENCE-8B5CF6?style=flat-square\&labelColor=0D1117)" />
-&#x20; \<img src="[https://img.shields.io/badge/INTELLIGENT-SYSTEMS-06B6D4?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/INTELLIGENT-SYSTEMS-06B6D4?style=flat-square\&labelColor=0D1117)" />
-\</p>
+<br/><br/>
 
 **Designing, engineering and deploying intelligent digital products.**
 
-*Full-Stack Engineering · AI/ML · LLM Applications · System Integration*
+Full-Stack Engineering · AI/ML · LLM Applications · System Integration
 
-\<br/>
+<br/>
 
-\<a href="[https://www.linkedin.com/in/abdoulsalamally/](https://www.linkedin.com/in/abdoulsalamally/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/abdoulsalamally](https://github.com/abdoulsalamally)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="mailto\:abdelsalami2016\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://t.me/abdoulsalamally](https://t.me/abdoulsalamally)"> \<img src="[https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a>
+<a href="https://www.linkedin.com/in/abdoulsalamally/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/abdoulsalamally">
+<img src="https://img.shields.io/badge-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:abdelsalami2016@gmail.com">
+<img src="https://img.shields.io/badge-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://t.me/abdoulsalamally">
+<img src="https://img.shields.io/badge-TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -58,45 +69,45 @@ I focus on transforming complex business processes into intelligent, scalable di
 
 ## `02` / TECHNOLOGY STACK
 
-### Languages & Core Technologies
+**Languages & Core Technologies**
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=typescript,javascript,python,sql,c&theme=dark](https://skillicons.dev/icons?i=typescript,javascript,python,sql,c\&theme=dark)" />
-\</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=typescript,javascript,python,sql,c&theme=dark" />
+</p>
 
-### Frontend Engineering
+**Frontend Engineering**
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,angular,ionic,html,css,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=react,nextjs,angular,ionic,html,css,tailwind,bootstrap\&theme=dark)" />
-\</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ionic,html,css,tailwind,bootstrap&theme=dark" />
+</p>
 
-### Backend & Infrastructure
+**Backend & Infrastructure**
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mysql,firebase,docker,git,github&theme=dark](https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mysql,firebase,docker,git,github\&theme=dark)" />
-\</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,postgres,mysql,firebase,docker,git,github&theme=dark" />
+</p>
 
-### AI / Machine Learning
+**AI / Machine Learning**
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch,opencv\&theme=dark)" />
-\</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" />
+</p>
 
-\<p align="center">
-\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=chainlink\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/LLMs-0F172A?style=flat-square&logo=openai&logoColor=white](https://img.shields.io/badge/LLMs-0F172A?style=flat-square\&logo=openai\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/RAG%20SYSTEMS-312E81?style=flat-square](https://img.shields.io/badge/RAG%20SYSTEMS-312E81?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/AI%20AGENTS-164E63?style=flat-square](https://img.shields.io/badge/AI%20AGENTS-164E63?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/EMBEDDINGS-1D4ED8?style=flat-square](https://img.shields.io/badge/EMBEDDINGS-1D4ED8?style=flat-square)" />
-\</p>
+<p align="center">
+<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=flat-square" />
+<img src="https://img.shields.io/badge/LLMs-0F172A?style=flat-square" />
+<img src="https://img.shields.io/badge/RAG%20SYSTEMS-312E81?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20AGENTS-164E63?style=flat-square" />
+<img src="https://img.shields.io/badge/EMBEDDINGS-1D4ED8?style=flat-square" />
+</p>
 
 ---
 
 ## `03` / ENGINEERING DOMAINS
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Full-Stack Engineering
 
@@ -107,8 +118,8 @@ I focus on transforming complex business processes into intelligent, scalable di
 - Enterprise application systems
 - Cross-platform mobile development
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Artificial Intelligence
 
@@ -119,10 +130,10 @@ I focus on transforming complex business processes into intelligent, scalable di
 - NLP & semantic search
 - AI-powered workflow solutions
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### Systems & Integration
 
@@ -132,8 +143,8 @@ I focus on transforming complex business processes into intelligent, scalable di
 - Database-driven systems
 - Cloud application development
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### Intelligent Products
 
@@ -143,37 +154,33 @@ I focus on transforming complex business processes into intelligent, scalable di
 - Data intelligence systems
 - IoT-enabled solutions
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## `04` / GITHUB ACTIVITY
 
-\<div align="center">
+<div align="center">
 
-\<!-- GITHUB STREAK -->
+<!-- CONTRIBUTION STREAK -->
 
-\<img width="80%" src="[https://streak-stats.demolab.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com/?user=abdoulsalamally\&theme=tokyonight\&hide_border=true\&background=0D1117)" alt="GitHub Contribution Streak" />
+<img src="https://streak-stats.demolab.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true&background=0D1117" width="80%" alt="GitHub Contribution Streak" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<!-- GITHUB STATISTICS INCLUDING AUTHORIZED PRIVATE DATA -->
+<!-- GITHUB STATISTICS -->
 
-\<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=abdoulsalamally&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=contributions&cache_seconds=86400](https://github-stats-extended.vercel.app/api?username=abdoulsalamally\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true\&show=contributions\&cache_seconds=86400)" alt="GitHub Statistics Including Private Contributions" />
+<img src="https://github-stats-extended.vercel.app/api?username=abdoulsalamally&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&show=contributions" width="100%" alt="GitHub Statistics" />
 
-\<!-- TOP PROGRAMMING LANGUAGES -->
+<br/><br/>
 
-\<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=abdoulsalamally&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&count_private=true&cache_seconds=86400](https://github-stats-extended.vercel.app/api/top-langs/?username=abdoulsalamally\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=10\&count_private=true\&cache_seconds=86400)" alt="Top Programming Languages Including Private Repositories" />
+<!-- TOP PROGRAMMING LANGUAGES -->
 
-\<br/>\<br/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=abdoulsalamally&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%" alt="Top Programming Languages" />
 
-\<!-- CONTRIBUTION GRAPH -->
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=abdoulsalamally&bg_color=0D1117&color=58A6FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=abdoulsalamally\&bg_color=0D1117\&color=58A6FF\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" alt="GitHub Contribution Activity Graph" />
-
-\</div>
+</div>
 
 ---
 
@@ -197,18 +204,18 @@ engineering_philosophy:
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ENGINEERED FOR WHAT'S NEXT.
 
 **Ideas → Architecture → Engineering → Intelligence → Impact**
 
-\<br/>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=abdoulsalamally&label=PROFILE%20TRAFFIC&color=0EA5E9&style=flat-square](https://komarev.com/ghpvc/?username=abdoulsalamally\&label=PROFILE%20TRAFFIC\&color=0EA5E9\&style=flat-square)" />
+<img src="https://komarev.com/ghpvc/?username=abdoulsalamally&label=PROFILE%20TRAFFIC&color=0EA5E9&style=flat-square" alt="Profile Views" />
 
-\<br/>\<br/>
+<br/><br/>
 
 *Building intelligent systems. Engineering meaningful solutions.*
 
-\</div>
+</div>
