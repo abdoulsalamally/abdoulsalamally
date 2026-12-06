@@ -159,20 +159,23 @@ I am particularly interested in transforming complex business processes into int
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdoulsalamally&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" />
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdoulsalamally&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<!-- CONTRIBUTION STREAK -->
+<img width="80%" src="https://streak-stats.demolab.com/?user=abdoulsalamally&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abdoulsalamally&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<!-- GITHUB STATISTICS -->
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=abdoulsalamally&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
+
+<!-- TOP LANGUAGES -->
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=abdoulsalamally&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Programming Languages" />
+
+<br/><br/>
+
+<!-- CONTRIBUTION ACTIVITY -->
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdoulsalamally&bg_color=0D1117&color=58A6FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity" />
 
 </div>
-
 ---
 
 ## `05` / CURRENT DIRECTION
